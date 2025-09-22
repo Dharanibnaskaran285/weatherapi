@@ -7,7 +7,10 @@ import 'package:apimeth/todos/todos1.dart';
 import 'package:apimeth/todos/todos2.dart';
 import 'package:flutter/material.dart';
 
+import 'Task/taskone.dart';
+import 'e commerce/product.dart';
 import 'getmethod/Task2.dart';
+import 'getmethod/get&post.dart';
 import 'getmethod/weather.dart';
 
 
@@ -23,7 +26,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-     home: Weather(),
+     home: getpost(),
     );
   }
 }

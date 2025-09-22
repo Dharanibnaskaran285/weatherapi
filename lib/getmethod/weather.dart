@@ -104,8 +104,6 @@ class _WeatherState extends State<Weather> {
             ):Text("Please enter city")
           ],
         ),
-
-
       )
       // FutureBuilder(future: getDetails(), builder: (BuildContext context,snapshot){
       //   if(snapshot.connectionState==ConnectionState.waiting){
